@@ -1,5 +1,6 @@
 import datetime
 from typing import List, Literal, Optional
+
 from pydantic import BaseModel, Field, field_validator
 
 # AI 자동 분류 값 (DB/API 에는 영문 코드로 저장하고, 화면에서 한글로 표시)

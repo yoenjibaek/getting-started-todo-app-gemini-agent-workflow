@@ -4,9 +4,8 @@ import pytest
 from httpx import ASGITransport, AsyncClient
 
 from src.main import app
-from src.models import Classification
+from src.models import Classification, ItemCreate
 from src.routes.items import add_item
-from src.models import ItemCreate
 
 ITEM = {
     "id": "1",

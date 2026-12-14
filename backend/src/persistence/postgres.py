@@ -1,7 +1,8 @@
-import os
 import asyncio
+import os
+from typing import Any, Dict, List, Optional
+
 import asyncpg
-from typing import List, Optional, Dict, Any
 
 _pool: Optional[asyncpg.Pool] = None
 

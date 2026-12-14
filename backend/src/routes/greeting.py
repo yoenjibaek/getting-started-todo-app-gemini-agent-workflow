@@ -1,5 +1,7 @@
 from typing import Literal
+
 from fastapi import APIRouter
+
 from ..models import GreetingResponse
 
 router = APIRouter(tags=["greeting"])

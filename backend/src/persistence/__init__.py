@@ -1,5 +1,6 @@
 import os
-from . import sqlite, postgres
+
+from . import postgres, sqlite
 
 if os.getenv("POSTGRES_HOST") or os.getenv("POSTGRES_HOST_FILE"):
     _backend = postgres

@@ -1,10 +1,11 @@
-import pytest
 from unittest.mock import AsyncMock, patch
-from httpx import AsyncClient, ASGITransport
+
+import pytest
+from httpx import ASGITransport, AsyncClient
+
 from src.main import app
-from src.models import ItemCreate
+from src.models import Classification, ItemCreate
 from src.routes.items import add_item
-from src.models import Classification
 
 CLASSIFICATION = Classification(category="study", priority="high")
 

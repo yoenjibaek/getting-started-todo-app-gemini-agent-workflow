@@ -1,10 +1,23 @@
-import uuid
 import datetime
+import uuid
 from typing import List, Optional
+
 from fastapi import APIRouter, HTTPException, Query, Response, status
-from ..models import Briefing, BriefingRequest, BulkDelete, BulkDeleteResult, Category, CategoryCount, Item, ItemCreate, ItemUpdate, valid_date
-from .. import persistence as db
+
 from .. import ai
+from .. import persistence as db
+from ..models import (
+    Briefing,
+    BriefingRequest,
+    BulkDelete,
+    BulkDeleteResult,
+    Category,
+    CategoryCount,
+    Item,
+    ItemCreate,
+    ItemUpdate,
+    valid_date,
+)
 
 router = APIRouter(tags=["items"])
 

@@ -1,6 +1,8 @@
 import os
+
 import pytest
 import pytest_asyncio
+
 from src.persistence import sqlite as db
 
 LOCATION = os.getenv("SQLITE_DB_LOCATION", "/etc/todos/todo.db")

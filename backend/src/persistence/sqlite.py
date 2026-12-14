@@ -1,6 +1,7 @@
 import os
+from typing import Any, Dict, List, Optional
+
 import aiosqlite
-from typing import List, Optional, Dict, Any
 
 LOCATION = os.getenv("SQLITE_DB_LOCATION", "/etc/todos/todo.db")
 _db: Optional[aiosqlite.Connection] = None
